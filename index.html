@@ -1,246 +1,76 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Planogram A384 | AZKO Asia Plaza Tasikmalaya</title>
 <style>
-:root{--navy:#15243a;--blue:#2463eb;--bg:#f3f6fb;--line:#e4e9f1;--muted:#64748b;--green:#16865b}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#182235;font:15px/1.5 Arial,Helvetica,sans-serif}
-header{background:linear-gradient(120deg,#14243b,#263f61);color:#fff;padding:24px max(20px,calc((100% - 1240px)/2))}
-header .eyebrow{font-size:12px;letter-spacing:1.4px;color:#b8c8df;font-weight:700}header h1{margin:6px 0;font-size:27px}header p{margin:0;color:#d3deec}
-main{max-width:1240px;margin:22px auto;padding:0 18px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:18px}
-.stat,.panel{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 3px 12px #1a2d4a0a}
-.stat{padding:16px 18px}.stat small{color:var(--muted)}.stat strong{display:block;font-size:25px;margin-top:4px}
-.progress{height:8px;background:#e9eef6;border-radius:99px;margin-top:10px;overflow:hidden}.progress span{display:block;height:100%;width:0;background:var(--green);transition:width .2s}
-.layout{display:grid;grid-template-columns:285px minmax(0,1fr);gap:18px;align-items:start}
-.panel{padding:17px}.panel h2{font-size:17px;margin:0 0 13px}
-.dept-list{display:flex;flex-direction:column;gap:6px;max-height:690px;overflow:auto}
-.dept{border:1px solid transparent;background:#f7f9fc;border-radius:9px;padding:10px 11px;text-align:left;cursor:pointer;display:flex;align-items:center;justify-content:space-between;color:#243247;font-size:13px}
-.dept:hover{background:#edf3ff}.dept.active{background:#eaf1ff;border-color:#b9ceff;color:#174fc5;font-weight:700}
-.dot{width:8px;height:8px;border-radius:50%;background:#cbd5e1;display:inline-block;margin-right:8px;flex-shrink:0}.dot.done{background:#16a36a}
-.dept-name{display:flex;align-items:center}.count{font-size:11px;color:var(--muted)}
-.content-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:14px}.content-head h2{margin:0 0 3px;font-size:21px}.sub{color:var(--muted);font-size:13px}
-.actions{display:flex;gap:8px;flex-wrap:wrap}
-button,.file-btn{border:0;border-radius:8px;padding:9px 12px;font-weight:700;cursor:pointer;font-size:13px}
-.primary{background:var(--blue);color:#fff}.secondary{background:#edf2f8;color:#26364c}.danger{background:#fff0f0;color:#b42318}
-.columns{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.card{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;min-width:0}
-.card-title{padding:12px 14px;border-bottom:1px solid var(--line);font-weight:700;font-size:14px}
-.card-body{padding:14px}
-.reference{height:380px;background:#f7f9fc;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--muted);padding:20px}
-.reference iframe{width:100%;height:100%;border:0}
-.reference-empty{max-width:270px}.reference-empty b{display:block;color:#26364c;margin-bottom:7px}
-.photo-stage{height:300px;border:2px dashed #cbd5e1;border-radius:10px;background:#fafcff;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}
-.photo-stage img{width:100%;height:100%;object-fit:contain;background:#f8fafc}
-.photo-placeholder{text-align:center;padding:20px;color:var(--muted)}.photo-placeholder .symbol{font-size:36px;margin-bottom:8px}
-.photo-actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}.photo-meta{font-size:12px;color:var(--muted);margin-top:9px}
-.info{margin-top:15px;background:#f0f6ff;border:1px solid #d8e7ff;padding:12px 14px;border-radius:10px;color:#355078;font-size:12px}
-.standards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:15px}
-.standard{background:#f8fafc;border:1px solid var(--line);padding:12px;border-radius:10px}.standard b{display:block;font-size:13px;margin-bottom:4px}.standard span{font-size:12px;color:var(--muted)}
-footer{text-align:center;color:#8491a3;font-size:12px;padding:25px}
-input[type=file]{display:none}
-@media(max-width:850px){.layout{grid-template-columns:1fr}.dept-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-height:260px}.columns{grid-template-columns:1fr}.reference{height:300px}}
-@media(max-width:520px){header h1{font-size:22px}.stats{gap:8px}.stat{padding:12px}.stat strong{font-size:21px}.stat small{font-size:11px}.dept-list{grid-template-columns:1fr 1fr}.content-head{display:block}.actions{margin-top:10px}.standards{grid-template-columns:1fr}}
-</style>
-</head>
+:root{--navy:#14243b;--blue:#2563eb;--bg:#f3f6fb;--line:#e3e9f2;--muted:#64748b;--green:#159568}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#172338;font:14px/1.5 Arial,sans-serif}
+header{background:linear-gradient(120deg,#14243b,#29496d);color:white;padding:22px max(18px,calc((100% - 1380px)/2))}
+header small{color:#bfd0e4;letter-spacing:1.5px;font-weight:bold}header h1{margin:5px 0;font-size:26px}header p{margin:0;color:#d5dfeb}
+main{max-width:1380px;margin:20px auto;padding:0 16px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px}.stat,.panel{background:white;border:1px solid var(--line);border-radius:13px;box-shadow:0 3px 12px #14243b0a}.stat{padding:14px 17px}.stat small{color:var(--muted)}.stat strong{display:block;font-size:24px;margin-top:3px}.bar{height:7px;background:#e9eef5;border-radius:20px;overflow:hidden;margin-top:8px}.bar span{display:block;height:100%;background:var(--green);width:0}
+.layout{display:grid;grid-template-columns:255px minmax(0,1fr);gap:15px;align-items:start}.panel{padding:15px}.panel h2{font-size:16px;margin:0 0 12px}.dept-list{display:flex;flex-direction:column;gap:5px;max-height:760px;overflow:auto}
+.dept{border:1px solid transparent;background:#f7f9fc;border-radius:8px;padding:9px;text-align:left;cursor:pointer;display:flex;justify-content:space-between;gap:7px;color:#26364c;font-size:12px}.dept.active{background:#eaf1ff;border-color:#b9ceff;color:#174fc5;font-weight:bold}.dept span:last-child{color:#718096;white-space:nowrap}.head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:12px}.head h2{font-size:21px;margin:0 0 2px}.muted{color:var(--muted);font-size:12px}.actions,.pager{display:flex;gap:7px;flex-wrap:wrap}
+button,.filelabel{border:0;border-radius:8px;padding:9px 12px;font-weight:bold;cursor:pointer;font-size:12px}.primary{background:var(--blue);color:#fff}.secondary{background:#edf2f8;color:#26364c}.danger{background:#fff0f0;color:#b42318}.disabled{opacity:.4;pointer-events:none}
+.pagebar{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#f6f8fc;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:12px}.pagebar strong{font-size:14px}.pagebar .pager{align-items:center}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:14px}.photo-card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;min-width:0}.photo-title{padding:12px 14px;border-bottom:1px solid var(--line);font-weight:bold;display:flex;justify-content:space-between;align-items:center}.photo-title small{font-weight:normal;color:var(--muted)}
+.stage{height:430px;background:#f8fafc;display:flex;align-items:center;justify-content:center;padding:10px;position:relative}.stage img{width:100%;height:100%;object-fit:contain}.empty{text-align:center;color:var(--muted);padding:20px}.empty .camera{font-size:38px}.empty b{display:block;color:#34445a;margin:6px 0}.photo-tools{padding:12px 14px;border-top:1px solid var(--line);display:flex;gap:7px;flex-wrap:wrap;align-items:center}.photo-tools input{display:none}.photo-info{font-size:11px;color:var(--muted);padding:0 14px 12px}
+.status{margin-top:13px;padding:11px 13px;border-radius:9px;background:#f0f7ff;border:1px solid #dceaff;color:#355078;font-size:12px}.status.complete{background:#eefaf4;border-color:#cceedd;color:#176344}
+.footer{color:#8491a3;text-align:center;font-size:11px;padding:22px}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.dept-list{display:grid;grid-template-columns:repeat(2,1fr);max-height:260px}.stage{height:350px}}
+@media(max-width:620px){header h1{font-size:21px}.stats{gap:7px}.stat{padding:10px}.stat strong{font-size:19px}.stat small{font-size:10px}.compare{grid-template-columns:1fr}.stage{height:330px}.head{display:block}.actions{margin-top:9px}.pagebar{align-items:flex-start;flex-direction:column}}
+</style></head>
 <body>
-<header>
-  <div class="eyebrow">AZKO ASIA PLAZA TASIKMALAYA</div>
-  <h1>Dashboard Planogram A384</h1>
-  <p>Monitoring standar display dan dokumentasi kondisi aktual setiap departemen.</p>
-</header>
+<header><small>AZKO ASIA PLAZA TASIKMALAYA</small><h1>Dashboard Dokumentasi Planogram</h1><p>Bandingkan foto acuan dengan progres display untuk setiap halaman planogram di tiap departemen.</p></header>
 <main>
-  <section class="stats">
-    <div class="stat"><small>Departemen selesai dokumentasi</small><strong id="doneCount">0 / 19</strong></div>
-    <div class="stat"><small>Belum ada foto aktual</small><strong id="remainingCount">19</strong></div>
-    <div class="stat"><small>Progress keseluruhan</small><strong id="progressText">0%</strong><div class="progress"><span id="progressBar"></span></div></div>
-  </section>
-  <div class="layout">
-    <aside class="panel">
-      <h2>Daftar Departemen</h2>
-      <div class="dept-list" id="deptList"></div>
-    </aside>
-    <section class="panel">
-      <div class="content-head">
-        <div><h2 id="currentDept">Electrical</h2><div class="sub">Pilih departemen, lihat referensi, lalu unggah foto display aktual.</div></div>
-        <div class="actions"><button class="secondary" id="exportBtn">Backup data</button><button class="secondary" id="importBtn">Pulihkan backup</button><input id="importFile" type="file" accept=".json,application/json"></div>
-      </div>
-      <div class="columns">
-        <div class="card">
-          <div class="card-title">Referensi Planogram</div>
-          <div class="reference" id="referenceBox">
-            <div class="reference-empty"><b>Referensi belum diatur</b>Tambahkan link Canva / PDF / dokumen planogram pada daftar konfigurasi di dalam file HTML.</div>
-          </div>
-          <div class="card-body"><div class="sub">Dokumen Canva asli untuk departemen terpilih. Jika pratinjau tidak tampil, buka langsung melalui <a id="openReference" href="#" target="_blank" rel="noopener">link referensi Canva ↗</a>.</div></div>
-        </div>
-        <div class="card">
-          <div class="card-title">Foto Aktual Display</div>
-          <div class="card-body">
-            <div class="photo-stage" id="photoStage"><div class="photo-placeholder"><div class="symbol">📷</div><b>Belum ada foto aktual</b><div class="sub">Unggah foto kondisi display departemen ini.</div></div></div>
-            <div class="photo-actions">
-              <label class="file-btn primary" for="photoInput">+ Unggah Foto</label>
-              <input id="photoInput" type="file" accept="image/jpeg,image/png,image/webp">
-              <button class="secondary" id="replaceBtn">Ganti Foto</button>
-              <button class="danger" id="deleteBtn">Hapus</button>
-            </div>
-            <div class="photo-meta" id="photoMeta">Format JPG, PNG, atau WEBP. Foto akan dikompres otomatis maksimal sekitar 1 MB.</div>
-          </div>
-        </div>
-      </div>
-      <div class="standards">
-        <div class="standard"><b>Standard Capacity</b><span>Standar kapasitas produk, rak, dan section.</span></div>
-        <div class="standard"><b>Standard Adjacency</b><span>Pengelompokan kategori dan penempatan produk yang saling berkaitan.</span></div>
-        <div class="standard"><b>Planogram Display</b><span>Visual susunan dan tata letak produk pada area display.</span></div>
-      </div>
-      <div class="info"><b>Catatan penyimpanan:</b> Foto disimpan di browser/perangkat ini (offline/local), bukan otomatis tersinkron ke perangkat karyawan lain. Gunakan tombol <b>Backup data</b> untuk menyimpan salinan dan <b>Pulihkan backup</b> untuk memindahkan data secara manual.</div>
-    </section>
-  </div>
-</main>
-<footer>Planogram A384 · Dashboard dokumentasi internal toko</footer>
+<section class="stats">
+ <div class="stat"><small>Departemen selesai</small><strong id="doneDept">0 / 19</strong></div>
+ <div class="stat"><small>Total halaman terdokumentasi</small><strong id="donePages">0</strong></div>
+ <div class="stat"><small>Progres dokumentasi</small><strong id="percent">0%</strong><div class="bar"><span id="bar"></span></div></div>
+</section>
+<div class="layout">
+<aside class="panel"><h2>Daftar Departemen</h2><div class="dept-list" id="deptList"></div></aside>
+<section class="panel">
+ <div class="head"><div><h2 id="deptTitle">Electrical</h2><div class="muted">Setiap halaman mempunyai foto acuan dan foto progres masing-masing.</div></div>
+ <div class="actions"><button class="secondary" id="backup">Backup data</button><button class="secondary" id="restore">Pulihkan backup</button><input id="backupFile" type="file" accept=".json"></div></div>
+ <div class="pagebar"><div><strong id="pageLabel">Halaman 1</strong><div class="muted" id="pageStatus">Foto acuan dan progres belum diunggah.</div></div>
+ <div class="pager"><button class="secondary" id="prev">← Sebelumnya</button><button class="primary" id="next">Selanjutnya →</button><button class="secondary" id="add">+ Tambah halaman</button></div></div>
+ <div class="compare">
+  <article class="photo-card"><div class="photo-title">① Foto Acuan Planogram <small id="refState">Belum ada foto</small></div><div class="stage" id="refStage"><div class="empty"><div class="camera">🖼️</div><b>Foto acuan halaman ini</b><span class="muted">Upload satu foto planogram sebagai standar.</span></div></div><div class="photo-tools"><label class="filelabel primary" for="refInput">+ Upload Foto Acuan</label><input id="refInput" type="file" accept="image/*"><button class="secondary" id="refReplace">Ganti</button><button class="danger" id="refDelete">Hapus</button></div><div class="photo-info" id="refInfo">Foto disimpan khusus untuk departemen dan halaman ini.</div></article>
+  <article class="photo-card"><div class="photo-title">② Foto Progres / Display <small id="actualState">Belum ada foto</small></div><div class="stage" id="actualStage"><div class="empty"><div class="camera">📷</div><b>Foto progres display</b><span class="muted">Upload foto kondisi display setelah dikerjakan.</span></div></div><div class="photo-tools"><label class="filelabel primary" for="actualInput">+ Upload Foto Progres</label><input id="actualInput" type="file" accept="image/*"><button class="secondary" id="actualReplace">Ganti</button><button class="danger" id="actualDelete">Hapus</button></div><div class="photo-info" id="actualInfo">Foto disimpan khusus untuk departemen dan halaman ini.</div></article>
+ </div>
+ <div class="status" id="statusNote">Lengkapi kedua foto pada halaman ini, lalu tekan Selanjutnya untuk mendokumentasikan halaman berikutnya. Tambah halaman dapat digunakan jika diperlukan.</div>
+</section></div></main>
+<div class="footer">Planogram A384 · Foto tersimpan di browser/perangkat ini.</div>
 <script>
-/* ==========================================================
-   KONFIGURASI DEPARTEMEN
-   Isi properti "url" dengan link Canva/PDF planogram masing-masing.
-   Contoh: { name: "Electrical", url: "https://www.canva.com/design/...." }
-   ========================================================== */
 const DEPARTMENTS = [
-{name:"Electrical",url:"https://www.canva.com/design/DAHJVlx7Qxg/pZZBgRDMAffB7y6xiioupQ/view"},
-{name:"Fans & Air Treatment",url:"https://www.canva.com/design/DAHJcLWffqU/itF2arRIisSExl7kQ0CSEQ/view"},
-{name:"Lighting",url:"https://www.canva.com/design/DAG7GGQam54/G2RFoe4XlFVHmCpwCa2lcg/view"},
-{name:"Locker, Cabinet & Racking",url:"https://www.canva.com/design/DAGsKmdxlnw/aaF4xTsuz9ngFLhIRb_SXg/view"},
-{name:"Paint Ladder BM",url:"https://www.canva.com/design/DAGsog-S4u0/9JtR0xJfOgUwvsKxcXiasg/view"},
-{name:"Plumbing & Sanitary",url:"https://www.canva.com/design/DAGsog-S4u0/9JtR0xJfOgUwvsKxcXiasg/view"},
-{name:"Safes, Office & Security Systems",url:"https://www.canva.com/design/DAHGQkW8Rhc/bNcJRhX1NwndvVL5GR5xJQ/view"},
-{name:"Tools & Hardware",url:"https://www.canva.com/design/DAHPPAi3awA/YtjJVezfS4-OFsqnmAs2RA/view"},
-{name:"Automotive",url:"https://www.canva.com/design/DAG0tIMX6m4/aRhdQ2ZEhGAlKr-kPOKzew/view"},
-{name:"LG AquaPet OL",url:"https://www.canva.com/design/DAG1Msr42Ik/ILdsrhbka8jgibnz8Vw4kQ/view"},
-{name:"Outdoor Comfort",url:"https://www.canva.com/design/DAGuEvcEIWM/PdJmOA9XglzOAO5chjL1uQ/view"},
-{name:"Sports & Health",url:"https://www.canva.com/design/DAG0bKvqG4w/0SkW5WL21Mz8jTnTIhKhsA/view"},
-{name:"Travels, Seasonal, Baby & Kids, F&B",url:"https://www.canva.com/design/DAGzSjSyAas/tCbuJ7angPZVSKSM3QqkWg/view"},
-{name:"Trendy Goods",url:"https://www.canva.com/design/DAHIUqm1P8s/sbkjvqzgAZZ0oRcreYK2_Q/view"},
-{name:"Appliances",url:"https://www.canva.com/design/DAHDiOxOV6M/0qfhPHvxE3Usp0jA5SlylQ/view"},
-{name:"Cleaning",url:"https://www.canva.com/design/DAGt3y9ZgvI/fDxPX48ZjLJsW5geET1A_A/view"},
-{name:"Home Comfort",url:"https://www.canva.com/design/DAGt9y2Rfg8/sJuvTk8OWZyLKcnwXB1lHA/view"},
-{name:"Home Storage",url:"https://www.canva.com/design/DAGtGipzq_M/tCtgBrJk6NAxoQVQlLtfnA/view"},
-{name:"Kitchenware",url:"https://www.canva.com/design/DAGexjpzEWs/ZqZ_mz5f6a16HqTNQDCCiA/view"}
+"Electrical","Fans & Air Treatment","Lighting","Locker, Cabinet & Racking","Paint Ladder BM","Plumbing & Sanitary","Safes, Office & Security Systems","Tools & Hardware","Automotive","LG AquaPet OL","Outdoor Comfort","Sports & Health","Travels, Seasonal, Baby & Kids, F&B","Trendy Goods","Appliances","Cleaning","Home Comfort","Home Storage","Kitchenware"
 ];
-
-const DB_NAME="PlanogramA384DB", STORE="photos";
-let db, selected=0, photoUrls={};
+const DB="PlanogramA384Pages",STORE="photos";let db,dept=0,page=0,counts=DEPARTMENTS.map(()=>1),urls={};
 const $=id=>document.getElementById(id);
-
-function openDB(){return new Promise((resolve,reject)=>{
- const req=indexedDB.open(DB_NAME,1);
- req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains(STORE))req.result.createObjectStore(STORE)};
- req.onsuccess=()=>{db=req.result;resolve(db)};req.onerror=()=>reject(req.error);
-})}
-function getPhoto(key){return new Promise((resolve,reject)=>{const r=db.transaction(STORE).objectStore(STORE).get(key);r.onsuccess=()=>resolve(r.result||null);r.onerror=()=>reject(r.error)})}
-function savePhoto(key,value){return new Promise((resolve,reject)=>{const tx=db.transaction(STORE,"readwrite");tx.objectStore(STORE).put(value,key);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error)})}
-function removePhoto(key){return new Promise((resolve,reject)=>{const tx=db.transaction(STORE,"readwrite");tx.objectStore(STORE).delete(key);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error)})}
-function keyFor(i){return "dept-"+i}
-function renderList(){
- $("deptList").innerHTML="";
- DEPARTMENTS.forEach((d,i)=>{
-  const b=document.createElement("button");b.className="dept"+(i===selected?" active":"");
-  b.innerHTML=`<span class="dept-name"><i class="dot ${photoUrls[i]?"done":""}"></i>${d.name}</span><span class="count">${photoUrls[i]?"✓":"—"}</span>`;
-  b.onclick=()=>selectDept(i);$("deptList").appendChild(b);
- });
- const done=Object.keys(photoUrls).filter(k=>photoUrls[k]).length;
- $("doneCount").textContent=`${done} / ${DEPARTMENTS.length}`;
- $("remainingCount").textContent=DEPARTMENTS.length-done;
- const pct=Math.round(done/DEPARTMENTS.length*100);
- $("progressText").textContent=pct+"%";$("progressBar").style.width=pct+"%";
-}
-async function selectDept(i){
- selected=i;$("currentDept").textContent=DEPARTMENTS[i].name;
- renderList();renderReference();
- const record=await getPhoto(keyFor(i));showPhoto(record);
-}
-function renderReference(){
- const url=DEPARTMENTS[selected].url;
- const direct=$("openReference");if(direct){direct.href=url||"#";direct.style.pointerEvents=url?"auto":"none";}
- const box=$("referenceBox");box.innerHTML="";
- if(url){
-  const frame=document.createElement("iframe");frame.src=url+"?embed";frame.loading="lazy";frame.allowFullscreen=true;frame.title="Referensi planogram "+DEPARTMENTS[selected].name;box.appendChild(frame);
- }else{
-  box.innerHTML='<div class="reference-empty"><b>Referensi belum tersedia</b>Link dokumen untuk departemen ini belum diisi.</div>';
- }
-}
-function showPhoto(record){
- const stage=$("photoStage");stage.innerHTML="";
- if(record&&record.blob){
-  const url=URL.createObjectURL(record.blob);photoUrls[selected]=url;
-  const img=document.createElement("img");img.src=url;img.alt="Foto aktual "+DEPARTMENTS[selected].name;stage.appendChild(img);
-  $("photoMeta").textContent=`Foto tersimpan · ${record.name||"foto display"} · ${(record.blob.size/1024).toFixed(0)} KB · ${record.date||""}`;
- }else{
-  delete photoUrls[selected];
-  stage.innerHTML='<div class="photo-placeholder"><div class="symbol">📷</div><b>Belum ada foto aktual</b><div class="sub">Unggah foto kondisi display departemen ini.</div></div>';
-  $("photoMeta").textContent="Format JPG, PNG, atau WEBP. Foto akan dikompres otomatis maksimal sekitar 1 MB.";
- }
- renderList();
-}
-async function compressImage(file){
- if(!file.type.startsWith("image/"))throw new Error("File harus berupa gambar.");
- const img=new Image(),src=URL.createObjectURL(file);
- try{
-  await new Promise((res,rej)=>{img.onload=res;img.onerror=()=>rej(new Error("Gambar tidak dapat dibaca."));img.src=src});
-  const scale=Math.min(1,1800/Math.max(img.width,img.height));
-  const canvas=document.createElement("canvas");canvas.width=Math.round(img.width*scale);canvas.height=Math.round(img.height*scale);
-  canvas.getContext("2d").drawImage(img,0,0,canvas.width,canvas.height);
-  let quality=.86,blob=await new Promise(r=>canvas.toBlob(r,"image/jpeg",quality));
-  while(blob&&blob.size>1024*1024&&quality>.42){quality-=.08;blob=await new Promise(r=>canvas.toBlob(r,"image/jpeg",quality))}
-  if(!blob)throw new Error("Gagal memproses gambar.");
-  if(blob.size>1024*1024)throw new Error("Ukuran foto masih lebih dari 1 MB. Coba foto dengan resolusi lebih kecil.");
-  return blob;
- }finally{URL.revokeObjectURL(src)}
-}
-async function handleUpload(file){
- if(!file)return;
- try{
-  $("photoMeta").textContent="Memproses dan menyimpan foto...";
-  const blob=await compressImage(file);
-  await savePhoto(keyFor(selected),{blob,name:file.name,date:new Date().toLocaleString("id-ID")});
-  const old=photoUrls[selected];if(old)URL.revokeObjectURL(old);
-  showPhoto(await getPhoto(keyFor(selected)));
- }catch(e){alert(e.message||"Foto gagal disimpan.");$("photoMeta").textContent="Silakan coba unggah kembali."}
- $("photoInput").value="";
-}
-$("photoInput").addEventListener("change",e=>handleUpload(e.target.files[0]));
-$("replaceBtn").onclick=()=>$("photoInput").click();
-$("deleteBtn").onclick=async()=>{
- if(!confirm("Hapus foto aktual untuk departemen ini?"))return;
- await removePhoto(keyFor(selected));const old=photoUrls[selected];if(old)URL.revokeObjectURL(old);showPhoto(null);
-};
-$("exportBtn").onclick=async()=>{
- const data={app:"Planogram A384",version:1,exportedAt:new Date().toISOString(),departments:[]};
- for(let i=0;i<DEPARTMENTS.length;i++){
-  const r=await getPhoto(keyFor(i));
-  if(r){data.departments.push({index:i,name:DEPARTMENTS[i].name,fileName:r.name,date:r.date,dataUrl:await blobToDataURL(r.blob)})}
- }
- const blob=new Blob([JSON.stringify(data)],{type:"application/json"});
- const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="backup-planogram-a384.json";a.click();URL.revokeObjectURL(a.href);
-};
-function blobToDataURL(blob){return new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(r.result);r.onerror=rej;r.readAsDataURL(blob)})}
-function dataURLToBlob(url){return fetch(url).then(r=>r.blob())}
-$("importBtn").onclick=()=>$("importFile").click();
-$("importFile").onchange=async e=>{
- const file=e.target.files[0];if(!file)return;
- try{
-  const data=JSON.parse(await file.text());
-  if(data.app!=="Planogram A384"||!Array.isArray(data.departments))throw new Error("File backup tidak sesuai.");
-  for(const item of data.departments){
-   if(Number.isInteger(item.index)&&item.index>=0&&item.index<DEPARTMENTS.length&&item.dataUrl){
-    const blob=await dataURLToBlob(item.dataUrl);
-    await savePhoto(keyFor(item.index),{blob,name:item.fileName||"foto backup",date:item.date||"Dipulihkan"});
-   }
-  }
-  await selectDept(selected);alert("Backup berhasil dipulihkan.");
- }catch(err){alert(err.message||"File backup tidak dapat dibaca.")}
- e.target.value="";
-};
-(async()=>{try{await openDB();await selectDept(0)}catch(e){alert("Browser tidak mendukung penyimpanan lokal. Coba gunakan Chrome terbaru.")}})();
-</script>
-</body>
-</html>
+const key=(d,p,s)=>`d${d}-p${p}-${s}`;
+function openDB(){return new Promise((ok,no)=>{let r=indexedDB.open(DB,1);r.onupgradeneeded=()=>r.result.createObjectStore(STORE);r.onsuccess=()=>{db=r.result;ok()};r.onerror=()=>no(r.error)})}
+function get(k){return new Promise((ok,no)=>{let r=db.transaction(STORE).objectStore(STORE).get(k);r.onsuccess=()=>ok(r.result||null);r.onerror=()=>no(r.error)})}
+function put(k,v){return new Promise((ok,no)=>{let t=db.transaction(STORE,"readwrite");t.objectStore(STORE).put(v,k);t.oncomplete=ok;t.onerror=()=>no(t.error)})}
+function del(k){return new Promise((ok,no)=>{let t=db.transaction(STORE,"readwrite");t.objectStore(STORE).delete(k);t.oncomplete=ok;t.onerror=()=>no(t.error)})}
+async function photoDone(d,p){return !!(await get(key(d,p,"ref")))&&!!(await get(key(d,p,"actual")))}
+async function renderList(){let root=$("deptList");root.innerHTML="";for(let i=0;i<DEPARTMENTS.length;i++){let done=0;for(let p=0;p<counts[i];p++)if(await photoDone(i,p))done++;let b=document.createElement("button");b.className="dept"+(i===dept?" active":"");b.innerHTML=`<span>${DEPARTMENTS[i]}</span><span>${done}/${counts[i]} hlm</span>`;b.onclick=()=>selectDept(i);root.appendChild(b)}}
+async function updateStats(){let doneD=0,total=0,done=0;for(let d=0;d<DEPARTMENTS.length;d++){let all=true;for(let p=0;p<counts[d];p++){total++;if(await photoDone(d,p))done++;else all=false}if(all&&counts[d]>0)doneD++} $("doneDept").textContent=`${doneD} / ${DEPARTMENTS.length}`;$("donePages").textContent=`${done} / ${total}`;let pct=total?Math.round(done/total*100):0;$("percent").textContent=pct+"%";$("bar").style.width=pct+"%"}
+async function renderImage(side){let rec=await get(key(dept,page,side));let stage=$(side==="ref"?"refStage":"actualStage"),state=$(side==="ref"?"refState":"actualState"),info=$(side==="ref"?"refInfo":"actualInfo");stage.innerHTML="";if(rec?.blob){let url=URL.createObjectURL(rec.blob);if(urls[key(dept,page,side)])URL.revokeObjectURL(urls[key(dept,page,side)]);urls[key(dept,page,side)]=url;let img=document.createElement("img");img.src=url;img.alt=side==="ref"?"Foto acuan planogram":"Foto progres display";stage.appendChild(img);state.textContent="Sudah diunggah";info.textContent=`${rec.name||"Foto"} · ${(rec.blob.size/1024).toFixed(0)} KB · ${rec.date||""}`}else{stage.innerHTML=side==="ref"?'<div class="empty"><div class="camera">🖼️</div><b>Foto acuan halaman ini</b><span class="muted">Upload satu foto planogram sebagai standar.</span></div>':'<div class="empty"><div class="camera">📷</div><b>Foto progres display</b><span class="muted">Upload foto kondisi display setelah dikerjakan.</span></div>';state.textContent="Belum ada foto";info.textContent="Foto disimpan khusus untuk departemen dan halaman ini."}}
+async function renderPage(){ $("deptTitle").textContent=DEPARTMENTS[dept];$("pageLabel").textContent=`Halaman ${page+1} dari ${counts[dept]}`;$("prev").disabled=page===0;$("prev").classList.toggle("disabled",page===0);$("next").textContent=page===counts[dept]-1?"Halaman berikutnya →":"Selanjutnya →";await renderImage("ref");await renderImage("actual");let complete=await photoDone(dept,page);$("pageStatus").textContent=complete?"Kedua foto sudah lengkap.":"Foto acuan dan progres belum lengkap.";let note=$("statusNote");note.className="status"+(complete?" complete":"");note.textContent=complete?"Halaman ini sudah lengkap. Kamu bisa lanjut ke halaman berikutnya atau tambah halaman baru.":"Lengkapi foto acuan di kiri dan foto progres/display di kanan. Setiap halaman menyimpan fotonya sendiri.";await renderList();await updateStats()}
+async function selectDept(i){dept=i;page=0;await renderPage()}
+async function upload(side,file){if(!file)return;try{let img=new Image(),src=URL.createObjectURL(file);await new Promise((ok,no)=>{img.onload=ok;img.onerror=no;img.src=src});let scale=Math.min(1,1800/Math.max(img.width,img.height)),c=document.createElement("canvas");c.width=Math.round(img.width*scale);c.height=Math.round(img.height*scale);c.getContext("2d").drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(src);let q=.86,blob=await new Promise(ok=>c.toBlob(ok,"image/jpeg",q));while(blob.size>1024*1024&&q>.4){q-=.08;blob=await new Promise(ok=>c.toBlob(ok,"image/jpeg",q))}if(blob.size>1024*1024)throw Error("Foto masih lebih dari 1 MB.");await put(key(dept,page,side),{blob,name:file.name,date:new Date().toLocaleString("id-ID")});await renderPage()}catch(e){alert(e.message||"Foto gagal diproses.")}}
+$("refInput").onchange=e=>upload("ref",e.target.files[0]);$("actualInput").onchange=e=>upload("actual",e.target.files[0]);
+$("refReplace").onclick=()=>$("refInput").click();$("actualReplace").onclick=()=>$("actualInput").click();
+async function removeSide(side){if(!confirm("Hapus foto pada halaman ini?"))return;await del(key(dept,page,side));await renderPage()}
+$("refDelete").onclick=()=>removeSide("ref");$("actualDelete").onclick=()=>removeSide("actual");
+$("prev").onclick=async()=>{if(page>0){page--;await renderPage()}};
+$("next").onclick=async()=>{if(page===counts[dept]-1){counts[dept]++;}page++;await renderPage()};
+$("add").onclick=async()=>{counts[dept]++;page=counts[dept]-1;await renderPage()};
+$("backup").onclick=async()=>{let out={app:"Planogram A384 Pages",counts,photos:[]};for(let d=0;d<DEPARTMENTS.length;d++)for(let p=0;p<counts[d];p++)for(let s of ["ref","actual"]){let r=await get(key(d,p,s));if(r)out.photos.push({d,p,s,name:r.name,date:r.date,data:await toData(r.blob)})}let a=document.createElement("a"),u=URL.createObjectURL(new Blob([JSON.stringify(out)],{type:"application/json"}));a.href=u;a.download="backup-planogram-a384.json";a.click();URL.revokeObjectURL(u)};
+function toData(b){return new Promise(ok=>{let r=new FileReader();r.onload=()=>ok(r.result);r.readAsDataURL(b)})}
+$("restore").onclick=()=>$("backupFile").click();
+$("backupFile").onchange=async e=>{try{let data=JSON.parse(await e.target.files[0].text());if(data.app!=="Planogram A384 Pages")throw Error("File backup tidak sesuai.");counts=data.counts;for(let x of data.photos)await put(key(x.d,x.p,x.s),{blob:await (await fetch(x.data)).blob(),name:x.name,date:x.date});await renderPage();alert("Backup berhasil dipulihkan.")}catch(err){alert(err.message||"Backup gagal dipulihkan.")}e.target.value=""};
+(async()=>{try{await openDB();await renderPage()}catch(e){alert("Penyimpanan lokal tidak tersedia. Gunakan Chrome terbaru.")}})();
+</script></body></html>
