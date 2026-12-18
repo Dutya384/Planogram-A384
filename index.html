@@ -73,7 +73,7 @@ input[type=file]{display:none}
           <div class="reference" id="referenceBox">
             <div class="reference-empty"><b>Referensi belum diatur</b>Tambahkan link Canva / PDF / dokumen planogram pada daftar konfigurasi di dalam file HTML.</div>
           </div>
-          <div class="card-body"><div class="sub">Link referensi dapat diatur kemudian pada bagian <b>DEPARTMENTS</b> di dalam file HTML.</div></div>
+          <div class="card-body"><div class="sub">Dokumen Canva asli untuk departemen terpilih. Jika pratinjau tidak tampil, buka langsung melalui <a id="openReference" href="#" target="_blank" rel="noopener">link referensi Canva ↗</a>.</div></div>
         </div>
         <div class="card">
           <div class="card-title">Foto Aktual Display</div>
@@ -106,12 +106,26 @@ input[type=file]{display:none}
    Contoh: { name: "Electrical", url: "https://www.canva.com/design/...." }
    ========================================================== */
 const DEPARTMENTS = [
-"Electrical","Fans & Air Treatment","Lighting","Locker, Cabinet & Racking",
-"Paint Ladder BM","Plumbing & Sanitary","Safes, Office & Security Systems",
-"Tools & Hardware","Automotive","LG AquaPet OL","Outdoor Comfort","Sports & Health",
-"Travels, Seasonal, Baby & Kids, F&B","Trendy Goods","Appliances","Cleaning",
-"Home Comfort","Home Storage","Kitchenware"
-].map(name => ({name, url:""}));
+{name:"Electrical",url:"https://www.canva.com/design/DAHJVlx7Qxg/pZZBgRDMAffB7y6xiioupQ/view"},
+{name:"Fans & Air Treatment",url:"https://www.canva.com/design/DAHJcLWffqU/itF2arRIisSExl7kQ0CSEQ/view"},
+{name:"Lighting",url:"https://www.canva.com/design/DAG7GGQam54/G2RFoe4XlFVHmCpwCa2lcg/view"},
+{name:"Locker, Cabinet & Racking",url:"https://www.canva.com/design/DAGsKmdxlnw/aaF4xTsuz9ngFLhIRb_SXg/view"},
+{name:"Paint Ladder BM",url:"https://www.canva.com/design/DAGsog-S4u0/9JtR0xJfOgUwvsKxcXiasg/view"},
+{name:"Plumbing & Sanitary",url:"https://www.canva.com/design/DAGsog-S4u0/9JtR0xJfOgUwvsKxcXiasg/view"},
+{name:"Safes, Office & Security Systems",url:"https://www.canva.com/design/DAHGQkW8Rhc/bNcJRhX1NwndvVL5GR5xJQ/view"},
+{name:"Tools & Hardware",url:"https://www.canva.com/design/DAHPPAi3awA/YtjJVezfS4-OFsqnmAs2RA/view"},
+{name:"Automotive",url:"https://www.canva.com/design/DAG0tIMX6m4/aRhdQ2ZEhGAlKr-kPOKzew/view"},
+{name:"LG AquaPet OL",url:"https://www.canva.com/design/DAG1Msr42Ik/ILdsrhbka8jgibnz8Vw4kQ/view"},
+{name:"Outdoor Comfort",url:"https://www.canva.com/design/DAGuEvcEIWM/PdJmOA9XglzOAO5chjL1uQ/view"},
+{name:"Sports & Health",url:"https://www.canva.com/design/DAG0bKvqG4w/0SkW5WL21Mz8jTnTIhKhsA/view"},
+{name:"Travels, Seasonal, Baby & Kids, F&B",url:"https://www.canva.com/design/DAGzSjSyAas/tCbuJ7angPZVSKSM3QqkWg/view"},
+{name:"Trendy Goods",url:"https://www.canva.com/design/DAHIUqm1P8s/sbkjvqzgAZZ0oRcreYK2_Q/view"},
+{name:"Appliances",url:"https://www.canva.com/design/DAHDiOxOV6M/0qfhPHvxE3Usp0jA5SlylQ/view"},
+{name:"Cleaning",url:"https://www.canva.com/design/DAGt3y9ZgvI/fDxPX48ZjLJsW5geET1A_A/view"},
+{name:"Home Comfort",url:"https://www.canva.com/design/DAGt9y2Rfg8/sJuvTk8OWZyLKcnwXB1lHA/view"},
+{name:"Home Storage",url:"https://www.canva.com/design/DAGtGipzq_M/tCtgBrJk6NAxoQVQlLtfnA/view"},
+{name:"Kitchenware",url:"https://www.canva.com/design/DAGexjpzEWs/ZqZ_mz5f6a16HqTNQDCCiA/view"}
+];
 
 const DB_NAME="PlanogramA384DB", STORE="photos";
 let db, selected=0, photoUrls={};
@@ -146,11 +160,12 @@ async function selectDept(i){
 }
 function renderReference(){
  const url=DEPARTMENTS[selected].url;
+ const direct=$("openReference");if(direct){direct.href=url||"#";direct.style.pointerEvents=url?"auto":"none";}
  const box=$("referenceBox");box.innerHTML="";
  if(url){
-  const frame=document.createElement("iframe");frame.src=url;frame.loading="lazy";frame.allowFullscreen=true;frame.title="Referensi planogram "+DEPARTMENTS[selected].name;box.appendChild(frame);
+  const frame=document.createElement("iframe");frame.src=url+"?embed";frame.loading="lazy";frame.allowFullscreen=true;frame.title="Referensi planogram "+DEPARTMENTS[selected].name;box.appendChild(frame);
  }else{
-  box.innerHTML='<div class="reference-empty"><b>Referensi belum diatur</b>Tambahkan link Canva / PDF / dokumen planogram pada daftar konfigurasi di dalam file HTML.</div>';
+  box.innerHTML='<div class="reference-empty"><b>Referensi belum tersedia</b>Link dokumen untuk departemen ini belum diisi.</div>';
  }
 }
 function showPhoto(record){
